@@ -1,4 +1,4 @@
-#API = https://project-api-404.herokuapp.com/api/
+# API Documentation = https://project-api-404.herokuapp.com/api/
 
 # Host
 https://project-api-404.herokuapp.com/
